@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1021942315150",
+    "project_id": "flexa-app-94edc",
+    "storage_bucket": "flexa-app-94edc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021942315150:android:a29cb81f5aa86688cbf1df",
+        "android_client_info": {
+          "package_name": "com.example.flexa_app_nizi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAasFurswBsNXbC8BUwndmm3p0D8G4dzco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
